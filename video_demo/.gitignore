@@ -1,0 +1,22 @@
+# Exclude heavy raw production artifacts — keep only the final MP4 and scripts
+clips/
+clips_v2/
+motion/
+audio/
+build/
+qa_clips/
+shared_profile/
+
+# Playwright auth state files
+auth_state.json
+owner_state.json
+waiter_state.json
+guest_state.json
+
+# Keep:
+# BOLO_DUKAAN_FINAL_1080P.mp4
+# *.py (production scripts)
+# assets/
+# demo_meta.json
+# demo_creds.txt
+# qa_final_sheet.jpg
